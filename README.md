@@ -1,4 +1,5 @@
 # calculadora5
+<<<<<<< HEAD
 
 A new Flutter project.
 
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+calculadora de practica
+>>>>>>> 7f257463c31516c835927f0824add6c9de01ed15
